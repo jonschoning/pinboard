@@ -28,7 +28,7 @@ import Control.Monad.Logger
 import UnliftIO
 import Data.Time
 
-import Data.Text as T
+import Data.Text as T hiding (show)
 
 import Pinboard.Types
 import Data.Monoid
