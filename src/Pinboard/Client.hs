@@ -88,6 +88,7 @@ import Data.Bifunctor
 import Data.Function
 
 import Control.Applicative
+import Control.Monad(when)
 import Prelude
 
 -- | Create a default PinboardConfig using the supplied apiToken (ex: "use:ABCDEF0123456789ABCD")
